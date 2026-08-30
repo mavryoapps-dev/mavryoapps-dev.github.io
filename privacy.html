@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — MeseChiaro</title>
   <meta name="description" content="Privacy Policy di MeseChiaro.">
+  <link rel="icon" href="mesechiaro-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,7 +21,7 @@
 </header>
 <main>
   <h1>Privacy Policy di MeseChiaro</h1>
-  <p class="small">Ultimo aggiornamento: 29 agosto 2026</p>
+  <p class="small">Ultimo aggiornamento: 30 agosto 2026 · <a href="privacy-en.html" lang="en">English version</a></p>
 
   <section class="card">
     <h2>1. Titolare e contatti</h2>
@@ -29,52 +30,60 @@
   </section>
 
   <section class="card">
-    <h2>2. Dati gestiti dall'app</h2>
-    <p>MeseChiaro consente all'utente di inserire e gestire manualmente dati relativi alla propria contabilità personale, ad esempio conti, saldi, entrate, spese, categorie, note, metodi di pagamento e trasferimenti.</p>
-    <p>Questi dati vengono conservati localmente sul dispositivo dell'utente, salvo il caso in cui l'utente scelga volontariamente di creare un backup esterno.</p>
+    <h2>2. Dati gestiti localmente</h2>
+    <p>MeseChiaro consente all'utente di inserire e gestire manualmente dati relativi alla propria contabilità personale, ad esempio conti, saldi, entrate, spese, categorie, note, contanti, metodi di pagamento e trasferimenti.</p>
+    <p>Il database SQLite e le preferenze dell'app sono conservati sul dispositivo. MeseChiaro non collega conti bancari e non invia ad AdMob movimenti, saldi, categorie o note finanziarie.</p>
   </section>
 
   <section class="card">
     <h2>3. Backup locale e Google Drive</h2>
     <p>L'utente può creare backup locali dei propri dati. Può inoltre scegliere di collegare il proprio Account Google per salvare un backup su Google Drive.</p>
-    <p>Quando viene utilizzata questa funzione, MeseChiaro richiede l'autorizzazione Google Drive limitata <code>drive.file</code>, che consente all'app di accedere ai file di Google Drive creati o utilizzati dall'app stessa.</p>
+    <p>Quando viene utilizzata questa funzione, MeseChiaro richiede l'indirizzo email per identificare l'account collegato e l'autorizzazione Google Drive limitata <code>drive.file</code>, che consente all'app di accedere ai file di Google Drive creati o utilizzati dall'app stessa.</p>
     <p>Il collegamento a Google Drive è facoltativo. MeseChiaro non richiede l'accesso completo ai contenuti di Google Drive.</p>
+    <p>Il comando “Revoca accesso” interrompe l'accesso dell'app all'Account Google, ma non elimina i backup già salvati: quei file devono essere rimossi separatamente in Google Drive.</p>
   </section>
 
   <section class="card">
     <h2>4. Account Google</h2>
     <p>Se l'utente sceglie di collegare Google Drive, Google può mostrare all'app le informazioni necessarie per l'autenticazione dell'account, secondo le autorizzazioni richieste e le impostazioni del servizio Google.</p>
-    <p>L'uso delle informazioni ricevute dalle API di Google è limitato alle funzioni dichiarate nell'app, in particolare al backup e al ripristino scelti dall'utente.</p>
+    <p>L'uso e il trasferimento delle informazioni ricevute dalle API Google sono limitati alle funzioni di backup e ripristino richieste dall'utente e rispettano la Google API Services User Data Policy, inclusi i requisiti Limited Use. Queste informazioni non vengono usate per pubblicità o profilazione.</p>
   </section>
 
   <section class="card">
-    <h2>5. Pubblicità, profilazione e vendita dei dati</h2>
-    <p>La versione 1.0 di MeseChiaro non integra pubblicità comportamentale, non effettua profilazione commerciale e non vende i dati finanziari inseriti dall'utente.</p>
+    <h2>5. Pubblicità e consenso</h2>
+    <p>La versione gratuita può mostrare annunci tramite Google Mobile Ads (AdMob). Google e i suoi partner possono trattare indirizzo IP, identificatori del dispositivo o pubblicitari, diagnostica e dati relativi alle interazioni con gli annunci, secondo la configurazione applicabile e le scelte dell'utente.</p>
+    <p>Quando richiesto, l'app usa la User Messaging Platform (UMP) di Google per raccogliere o aggiornare le preferenze privacy. Le opzioni disponibili sono accessibili anche dalla schermata Privacy dell'app.</p>
+    <p>Mavryo Apps non vende i dati finanziari inseriti in MeseChiaro e non li usa per creare un profilo pubblicitario.</p>
   </section>
 
   <section class="card">
-    <h2>6. Connessioni bancarie</h2>
-    <p>MeseChiaro non è una banca e non collega automaticamente conti correnti, carte o altri servizi finanziari. I dati economici vengono inseriti manualmente dall'utente.</p>
+    <h2>6. Acquisti tramite Google Play</h2>
+    <p>Gli slot conto aggiuntivi e la rimozione degli annunci sono acquisti una tantum gestiti tramite Google Play Billing. Google Play elabora pagamento, ordine e licenza; MeseChiaro riceve le informazioni necessarie a riconoscere il prodotto e lo stato dell'acquisto. MeseChiaro non riceve i dati completi della carta o del metodo di pagamento.</p>
   </section>
 
   <section class="card">
-    <h2>7. Conservazione e cancellazione</h2>
-    <p>I dati locali restano sul dispositivo fino a quando l'utente non li modifica, li elimina, ripristina un backup o disinstalla l'app, fatti salvi eventuali backup esterni creati volontariamente dall'utente.</p>
-    <p>I file salvati su Google Drive restano sotto il controllo dell'utente nel proprio account Google e possono essere gestiti o eliminati dall'utente secondo le funzioni offerte dall'app e da Google Drive.</p>
+    <h2>7. Tassi di cambio BCE</h2>
+    <p>Per mostrare facoltativamente gli importi in USD, GBP o CHF, MeseChiaro scarica i tassi di riferimento pubblici della Banca Centrale Europea e li conserva in cache sul dispositivo. Gli importi canonici restano in EUR e nessun movimento o saldo viene inviato alla BCE.</p>
   </section>
 
   <section class="card">
-    <h2>8. Sicurezza</h2>
-    <p>MeseChiaro adotta controlli di integrità per le operazioni di backup e ripristino. Il database dell'app non deve essere considerato cifrato dall'app a livello applicativo.</p>
+    <h2>8. Esportazioni, conservazione e cancellazione</h2>
+    <p>I dati nel database dell'app restano sul dispositivo finché l'utente non li elimina o disinstalla l'app. Il ripristino sostituisce il database corrente con quello del backup selezionato.</p>
+    <p>PDF, file XLSX e backup locali esportati fuori dall'app restano nella posizione scelta dall'utente finché non vengono eliminati. I backup Drive restano nel Google Drive dell'utente finché non vengono rimossi da Drive.</p>
   </section>
 
   <section class="card">
-    <h2>9. Servizi di terze parti</h2>
-    <p>L'uso facoltativo di Google Drive è soggetto anche ai termini e alle informative privacy di Google.</p>
+    <h2>9. Sicurezza e controllo dell'utente</h2>
+    <p>MeseChiaro adotta controlli di integrità per backup e ripristino. Il database non deve essere considerato cifrato dall'app a livello applicativo. L'utente può consultare, modificare, esportare o eliminare i dati tramite le funzioni disponibili e può revocare l'accesso Google o modificare le preferenze pubblicitarie dall'app.</p>
   </section>
 
   <section class="card">
-    <h2>10. Modifiche alla presente informativa</h2>
+    <h2>10. Servizi di terze parti</h2>
+    <p>Google Drive, Google Play Billing, Google Mobile Ads/UMP e il servizio pubblico di tassi BCE sono soggetti anche ai termini e alle informative dei rispettivi fornitori.</p>
+  </section>
+
+  <section class="card">
+    <h2>11. Modifiche alla presente informativa</h2>
     <p>Questa Privacy Policy può essere aggiornata in caso di modifiche alle funzioni dell'app o agli obblighi applicabili. La data di ultimo aggiornamento è indicata all'inizio della pagina.</p>
   </section>
 </main>
